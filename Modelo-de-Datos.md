@@ -1,1 +1,1 @@
-[text](https://camilohurtadocc.github.io/tester/content/ClassDiagram_BvpPs_mAUAWGuRHe.html)
+[text](url)https://camilohurtadocc.github.io/tester/content/ClassDiagram_BvpPs_mAUAWGuRHe.html
