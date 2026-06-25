@@ -2,12 +2,12 @@
 Implementar un sistema web para administrar de manera eficiente el inventario y las ventas del PetShop, garantizando integridad de la información, control de stock y trazabilidad de las operaciones.
 
 ## Objetivos Específicos
-• Gestionar usuarios y roles del sistema.
-• Administrar clientes y categorías.
-• Registrar productos e inventario.
-• Controlar ventas y actualización automática del stock.
-• Generar consultas y reportes.
-• Garantizar la seguridad mediante autenticación JWT.
+1.  Gestionar usuarios y roles del sistema.
+1.  Administrar clientes y categorías.
+1.  Registrar productos e inventario.
+1.  Controlar ventas y actualización automática del stock.
+1.  Generar consultas y reportes.
+1.  Garantizar la seguridad mediante autenticación JWT.
 
 
 ### Alcance
