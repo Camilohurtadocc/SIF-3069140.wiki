@@ -227,7 +227,6 @@ Ventas
 </li>
 </ul>
 <blockquote data-start="3490" data-end="3575">
-<p data-start="3492" data-end="3575">Se recomienda anexar el diagrama Entidad-Relación (ER) correspondiente al proyecto.</p>
 </blockquote>
 <hr data-start="3577" data-end="3580">
 <h1 data-section-id="1p7q4ix" data-start="3582" data-end="3605">Requisitos de Calidad</h1>
