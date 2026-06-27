@@ -25,7 +25,7 @@ Implementar un sistema que permita administrar de manera eficiente el inventario
 
 ### Arquitectura
 
-* [[Documento de Arquitectura del Sistema]]
+* [[DOCUMENTO TECNICO DE ARQUITECTURA]]
 * [[Arquitectura General]]
 * [[Tecnologías Utilizadas]]
 * [[Modelo de Despliegue]]
